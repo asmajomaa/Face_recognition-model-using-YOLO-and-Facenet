@@ -1,0 +1,5 @@
+dataset/
+**/dataset/
+**/models/*.pkl
+**/attendance/*.csv
+**/discipline_report.csv
